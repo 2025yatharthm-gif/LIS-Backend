@@ -1,0 +1,28 @@
+{
+  "name": "institute-lis-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API for Institute Library Information System",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "init-db": "node scripts/initDb.js",
+    "seed-books": "node scripts/seedBooks.js",
+    "create-librarian": "node scripts/createLibrarian.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["library", "lis", "express", "sqlite"],
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2"
+  }
+}
